@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contribua | Manual de Recife</title>
+</head>
+
+
+<body>
+
+    <header id="topo">
+         <h1>Contribua com o manual</h1>
+
+         <p>
+            Compartilhe suas experiências, expressões e dicas para ajudar outras pessoas a conhecer o Recife.
+         </p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="mobilidade.html">Mobilidade</a></li>
+            <li><a href="codigos.html">Códigos da cidade</a></li>
+        </ul>
+    </nav>
+
+
+    <main>
+
+        <section>
+            <h2>A cidade também é feita por quem vive nela!</h2>
+
+            <p>
+                Você conhece alguma expressão, costume, lugar ou dica que merece fazer parte desse manual?
+                Compartilhe seus conhecimentos e ajude a ampliar as experiências de quem deseja conhecer o Recife.
+            </p>
+        </section>
+
+        <section>
+            <h2>Envie sua contribuição</h2>
+
+            <p>
+                Preencha os campos abaixo e compartilhe um pouco do que você conhece sobre Recife.
+            </p>
+
+            <form id="form-contribuicao">
+
+                <div>
+                    <label for="nome">Como deseja ser identificado? (opcional)</label>
+                    <input
+                         type="text"
+                         id="nome"
+                         name="nome"
+                         placeholder="Digite seu nome ou apelido">
+                </div>
+
+                <div>
+                    <label for="contribuicao">Qual é a sua contribuição?</label>
+
+                    <input
+                         type="text"
+                         id="contribuicao"
+                         name="contribuicao"
+                         placeholder="Uma expressão, costume ou dica"
+                         required>
+                </div>
+
+                <div>
+                    <label for="descricao">Conte mais sobre sua contribuição:</label>
+                    <textarea
+                         id="descricao"
+                         name="descricao"
+                         rows="5"
+                         placeholder="Explique o significado ou conte sua experiência..."
+                         required></textarea>
+                </div>
+
+                <button type="button" onclick="enviarWhatsApp()">
+                    Enviar contribuição pelo WhatsApp
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Manual de Sobrevivência em Recife</p>
+
+        <a href="#topo" >Voltar para o início da página</a>
+    </footer>
+
+
+</body>
+
+
+</html>
