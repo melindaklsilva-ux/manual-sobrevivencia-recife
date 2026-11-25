@@ -1,3 +1,4 @@
+/* BASES, CORES, CORPO E CABEÇALHO */
 /* #1 CONFIGURAÇÕES GERAIS */
 
 * {
@@ -47,6 +48,7 @@ header p {
     margin: auto;
 }
 
+/* NAVEGAÇÃO E CONTEÚDO */
 /* #4 MENU DE NAVEGAÇÃO COM FLEX BOX */
 
 nav {
@@ -112,6 +114,7 @@ p {
     margin-bottom: 15px;
 }
 
+/* LISTAS AGRUPAMENTOS E LINKS */
 /* #6 LISTAS E DESTAQUES */
 
 main ul {
@@ -151,6 +154,7 @@ main a:hover {
     color: var(--azul);
 }
 
+/* IMAGENS, TABELA E RODAPÉ */
 /* #9 IMAGENS */
 
 figure {
@@ -214,6 +218,7 @@ footer a {
  color: var(--branco);
 }
 
+/* FORMULARIO E ELEMENTO PERSONALIZADO */
 /* #12 FORMULÁRIOS */
 
 form label {
@@ -266,6 +271,7 @@ button:focus-visible {
  outline-offset: 3px;
 }
 
+/* FECHAMENTO DO MEU CSS */
 /* #14 RESPONSIVIDADE */
 
 @media (max-width: 700px) {
