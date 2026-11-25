@@ -1,5 +1,6 @@
 /* BASES, CORES, CORPO E CABEÇALHO */
 /* #1 CONFIGURAÇÕES GERAIS */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
 * {
     margin: 0;
@@ -8,29 +9,38 @@
 }
 
 :root {
-    --azul: #173F63;
-    --terracota: #B94F4B;
-    --amarelo: #D6A735;
-    --verde: #47775C;
-    --papel: #F5f0E5;
+    --azul: #11156F;
+    --terracota: #E31B23;
+    --amarelo: #FFE600;
+    --verde: #16852B;
+    --papel: #FFFFFF;
     --branco: #FFFFFF;
-    --texto: #26343D;
+    --texto: #24243B;
 }
 
 /* #2 CORPO DO SITE */
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
+    body {
+    font-family: 'Rubik', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
     background-color: var(--papel);
     color: var(--texto);
     line-height: 1.7;
-    font-size: 16px; 
-}
+    font-size: 16px;
+} 
 
 /* #3 CABEÇALHO */
 
-header {
-    background: linear-gradient(135deg, var(--azul), var(--verde));
+  header {
+    background:
+        linear-gradient(
+            rgba(15, 35, 50, 0.48),
+            rgba(15, 35, 50, 0.48)
+        ),
+        url("cabecalho-recife.png") center 40% / cover no-repeat;
+
     color: var(--branco);
     text-align: center;
     padding: 55px 20px;
@@ -95,6 +105,11 @@ section {
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2, h3 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 600;
 }
 
 h1, h2 {
