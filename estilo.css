@@ -1,0 +1,315 @@
+/* #1 CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul: #173F63;
+    --terracota: #B94F4B;
+    --amarelo: #D6A735;
+    --verde: #47775C;
+    --papel: #F5f0E5;
+    --branco: #FFFFFF;
+    --texto: #26343D;
+}
+
+/* #2 CORPO DO SITE */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--papel);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 16px; 
+}
+
+/* #3 CABEÇALHO */
+
+header {
+    background: linear-gradient(135deg, var(--azul), var(--verde));
+    color: var(--branco);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: var(--branco);
+    /*  */
+}
+
+header p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* #4 MENU DE NAVEGAÇÃO COM FLEX BOX */
+
+nav {
+    background-color:var(--branco);
+    padding: 15px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav ul {
+    list-style:none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--azul);
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+/* #5 CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+section {
+    background-color: var(--branco);
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2 {
+    color: var(--azul);
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: var(--verde);
+    margin: 20px 0 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* #6 LISTAS E DESTAQUES */
+
+main ul {
+    padding-left: 25px;
+    margin-bottom: 18px;
+}
+
+main li {
+    margin-bottom: 10px;
+}
+
+strong {
+    color: var(--azul);
+}
+
+/* #7 DIVS clima.html e formulario */
+
+main section > div {
+    background-color: var(--papel);
+    padding: 18px;
+    margin: 18px 0;
+    border-left: 4px solid var(--amarelo);
+    border-radius: 8px;
+}
+
+form > div {
+    margin-bottom: 20px;
+}
+
+/* #8 LINKS */
+
+a {
+    color: var(--terracota);
+}
+
+main a:hover {
+    color: var(--azul);
+}
+
+/* #9 IMAGENS */
+
+figure {
+    margin: 25px auto;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: var(--texto);
+    margin-top: 10px;
+}
+
+/* #10 TABELAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+ border: 1px solid #D9DFE2;
+ padding: 12px;
+ text-align: left;
+ vertical-align: top;
+}
+
+th {
+ background-color: var(--azul);
+ color: var(--branco);
+}
+
+/* #11 RODAPÉ */
+
+footer {
+ background: linear-gradient(135deg, var(--azul), var(--verde));
+ color: var(--branco);
+ text-align: center;
+ padding: 25px 20px;
+}
+
+
+
+
+
+footer p {
+ margin-bottom: 8px;
+}
+
+footer a {
+ color: var(--branco);
+}
+
+/* #12 FORMULÁRIOS */
+
+form label {
+ display: block;
+ font-weight: bold;
+ margin-bottom: 7px;
+}
+
+input, textarea {
+ width: 100%;
+ padding: 12px;
+ border: 1px solid #C8D0D4;
+ border-radius: 7px;
+ font-family: inherit;
+ font-size: 1rem;
+ color: var(--texto);
+ background-color: var(--branco);
+}
+
+textarea {
+ resize: vertical;
+}
+
+input:focus, textarea:focus {
+ outline: 2px solid var(--verde);
+ border-color: var(--verde);
+}
+
+/* #13 BOTOES PERSONALIZADOS */
+
+button {
+ background-color: var(--terracota);
+ color: var(--branco);
+ border: none;
+ padding: 13px 22px;
+ border-radius: 25px;
+ font-size: 1rem;
+ font-weight: bold;
+ cursor: pointer;
+ transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+ background-color: var(--azul);
+ transform: translateY(-2px);
+}
+
+button:focus-visible {
+ outline: 3px solid var(--amarelo);
+ outline-offset: 3px;
+}
+
+/* #14 RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+header {
+ padding: 36px 16px;
+ }
+
+
+header h1 {
+ font-size: 1.7rem;
+ }
+
+nav ul {
+ gap: 8px;
+ }
+
+nav a {
+ padding: 7px 10px;
+ font-size: 0.9rem;
+ }
+
+ main {
+ margin: 20px auto;
+ padding: 0 12px;
+ }
+
+ section {
+ padding: 20px;
+ }
+
+ table {
+ display: block;
+ overflow-x: auto;
+ white-space: nowrap;
+ }
+
+ th, td {
+ padding: 8px;
+ }
+
+ button {
+ max-width: 100%;
+ white-space: normal;
+ }
+
+}
